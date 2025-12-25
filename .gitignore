@@ -1,0 +1,171 @@
+# .gitignore for Link Prediction Sparsity Project
+
+# =============================================
+# PYTHON SPECIFIC
+# =============================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# =============================================
+# PROJECT SPECIFIC (YOUR FILES)
+# =============================================
+# Dataset files (should be downloaded automatically)
+data/
+!data/README.md  # Keep README if exists
+
+# Results and outputs (should be generated, not committed)
+results/
+!results/README.md  # Keep README
+*.pt
+*.pth
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.csv
+*.tsv
+*.json
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+
+# Model checkpoints
+checkpoints/
+models/saved_models/
+
+# Logs and experiments
+logs/
+wandb/
+mlruns/
+tensorboard/
+lightning_logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# =============================================
+# VIRTUAL ENVIRONMENT
+# =============================================
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+venv*/
+env*/
+
+# Conda
+.conda/
+conda*/
+
+# Poetry
+.poetry/
+
+# =============================================
+# GRAPH DATA SPECIFIC
+# =============================================
+# Large graph files
+*.graphml
+*.gexf
+*.gml
+*.gpickle
+
+# Processed data
+processed/
+interim/
+
+# =============================================
+# EXCEPTIONS (KEEP THESE)
+# =============================================
+# Keep these files
+!requirements.txt
+!setup.py
+!pyproject.toml
+!README.md
+!LICENSE
+!*.ipynb  # Keep notebooks if you want
+
+# Keep empty directories
+!.gitkeep
